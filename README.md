@@ -71,25 +71,7 @@ The model successfully detects and classifies facial emotions with high accuracy
 - Classify emotions for each detected face
 - Provide real-time emotion recognition
 
-## Contributing
 
-All pull requests are welcome! I appreciate any suggestions or improvements.
-
-[![GitHub issues](https://img.shields.io/github/issues/17arhaan/facial-recognition)](https://github.com/17arhaan/facial-recognition/issues)
-
-## License & Copyright
-
-© 17arhaan, Computer Science  
-Licensed under the [MIT License](LICENSE)
-
-[![GitHub license](https://img.shields.io/github/license/17arhaan/facial-recognition)](https://github.com/17arhaan/facial-recognition/blob/master/LICENSE)
-
-## Contact
-
-Feel free to reach out for any questions or collaborations:
-
-- GitHub: [17arhaan](https://github.com/17arhaan)
-- Project Repository: [facial-recognition](https://github.com/17arhaan/facial-recognition)
 
 ---
 
